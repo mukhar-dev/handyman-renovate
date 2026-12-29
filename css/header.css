@@ -1,0 +1,169 @@
+.header {
+  background-color: #26262e;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 var(--side);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+}
+
+.logo__mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: #eb731f;
+  color: #26262e;
+  font-size: 14px;
+}
+
+.header__nav {
+  display: none;
+}
+
+.nav__list {
+  display: flex;
+  gap: 24px;
+}
+
+.nav__link {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 24px;
+  transition: color 0.2s ease;
+}
+
+.nav__link:hover {
+  color: #eb731f;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header__actions .lang,
+.header__actions .header__contact {
+  display: none;
+}
+
+.lang {
+  align-items: center;
+  gap: 8px;
+}
+
+.lang__btn {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.lang__btn--active {
+  font-weight: 700;
+}
+
+.lang__separator {
+  color: #66666b;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.header__burger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+}
+
+.header__burger-line {
+  width: 24px;
+  height: 2px;
+  border-radius: 1px;
+  background-color: #ffffff;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+}
+
+.btn--primary {
+  background-color: #eb731f;
+  color: #26262e;
+}
+
+.btn--primary:hover {
+  background-color: #d4631a;
+}
+
+@media screen and (min-width: 768px) {
+  .header__actions .lang,
+  .header__actions .header__contact {
+    display: flex;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .header__container {
+    height: 80px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .logo__mark {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .header__nav {
+    display: block;
+  }
+
+  .header__actions {
+    gap: 32px;
+  }
+
+  .header__burger {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1360px) {
+  .nav__list {
+    gap: 40px;
+  }
+}

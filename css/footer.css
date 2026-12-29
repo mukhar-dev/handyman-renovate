@@ -1,0 +1,112 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 48px var(--side) 24px;
+  background: #26262e;
+}
+
+/* Телефон: бренд і колонки одне під одним */
+.footer__top {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer__text {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-light);
+}
+
+/* Колонка: Menu або Contact */
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__col-title {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--color-light);
+}
+
+.footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__link {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-white);
+  transition: color 0.2s ease;
+}
+
+.footer__link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 24px;
+  border-top: 1px solid #38383f;
+}
+
+.footer__copy,
+.footer__legal {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-light);
+}
+
+@media screen and (min-width: 768px) {
+  .footer {
+    gap: 48px;
+    padding: 64px var(--side) 32px;
+  }
+
+  .footer__top {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 40px 80px;
+  }
+
+  .footer__brand {
+    flex-basis: 100%;
+  }
+
+  .footer__col {
+    width: 240px;
+  }
+
+  .footer__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .footer__top {
+    flex-wrap: nowrap;
+  }
+
+  .footer__brand {
+    flex: 1;
+  }
+}
